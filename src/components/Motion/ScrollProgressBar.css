@@ -1,0 +1,12 @@
+.vyro-scroll-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #c8102e 0%, #ff4d4d 50%, #ae946d 100%);
+  transform-origin: 0% 50%;
+  z-index: 9999;
+  pointer-events: none;
+  box-shadow: 0 0 12px rgba(200, 16, 46, 0.75);
+}

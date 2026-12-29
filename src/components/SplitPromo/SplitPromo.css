@@ -1,17 +1,18 @@
 .vyro-split {
-  padding: 20px 0 52px;
+  padding: 96px 0;
   background-color: var(--vyro-white);
+  overflow: hidden;
 }
 
 .vyro-split__grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 18px;
+  gap: 24px;
 }
 
 .vyro-split__card {
   position: relative;
-  min-height: 460px;
+  min-height: 600px;
   display: flex;
   align-items: flex-end;
   overflow: hidden;

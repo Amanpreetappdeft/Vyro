@@ -1,6 +1,8 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useState } from "react";
+import Link from "next/link";
+import { motion } from "framer-motion";
 import "./ProductCarousel.css";
 
 function formatINR(amount) {
@@ -8,16 +10,7 @@ function formatINR(amount) {
 }
 
 export default function ProductCarousel({ id, title, products = [] }) {
-  const trackRef = useRef(null);
   const [wishlist, setWishlist] = useState({});
-
-  const scrollTrack = (direction) => {
-    if (!trackRef.current) return;
-    trackRef.current.scrollBy({
-      left: direction * 340,
-      behavior: "smooth",
-    });
-  };
 
   const toggleWishlist = (productId) => {
     setWishlist((prev) => ({
@@ -26,36 +19,27 @@ export default function ProductCarousel({ id, title, products = [] }) {
     }));
   };
 
+  const loopItems = [...products, ...products];
+
   return (
     <section id={id} className="vyro-carousel">
       <div className="vyro-container">
         <div className="vyro-carousel__top">
           <h2 className="vyro-carousel__title">{title}</h2>
-          <div className="vyro-carousel__controls">
-            <button
-              type="button"
-              className="vyro-carousel__nav-btn"
-              aria-label="Scroll left"
-              onClick={() => scrollTrack(-1)}
-            >
-              ‹
-            </button>
-            <button
-              type="button"
-              className="vyro-carousel__nav-btn"
-              aria-label="Scroll right"
-              onClick={() => scrollTrack(1)}
-            >
-              ›
-            </button>
-          </div>
         </div>
+      </div>
 
-        <div className="vyro-carousel__track" ref={trackRef}>
-          {products.map((product) => {
+      <div className="vyro-carousel__viewport">
+        <div className="vyro-carousel__loop">
+          {loopItems.map((product, idx) => {
             const isLiked = !!wishlist[product.id];
             return (
-              <article key={product.id} className="vyro-card">
+              <motion.article
+                key={`${product.id}-${idx}`}
+                className="vyro-card"
+                whileHover={{ y: -8 }}
+                transition={{ type: "spring", stiffness: 320, damping: 22 }}
+              >
                 <div className="vyro-card__media">
                   {product.badge && (
                     <span
@@ -67,26 +51,30 @@ export default function ProductCarousel({ id, title, products = [] }) {
                     </span>
                   )}
 
-                  <button
+                  <motion.button
                     type="button"
                     className={`vyro-card__wish ${isLiked ? "is-active" : ""}`}
                     aria-label={isLiked ? "Remove from wishlist" : "Add to wishlist"}
                     onClick={() => toggleWishlist(product.id)}
+                    whileHover={{ scale: 1.15 }}
+                    whileTap={{ scale: 0.78 }}
                   >
                     {isLiked ? "♥" : "♡"}
-                  </button>
+                  </motion.button>
 
-                  <img
-                    src={product.image}
-                    alt={product.name}
-                    className="vyro-card__img"
-                    onError={(e) => {
-                      e.currentTarget.style.opacity = "0";
-                    }}
-                  />
+                  <Link href={`/product/${product.id}`}>
+                    <img
+                      src={product.image}
+                      alt={product.name}
+                      className="vyro-card__img"
+                      onError={(e) => {
+                        e.currentTarget.style.opacity = "0";
+                      }}
+                    />
+                  </Link>
                 </div>
 
-                <div className="vyro-card__body">
+                <Link href={`/product/${product.id}`} className="vyro-card__body">
                   {product.colors?.length > 0 && (
                     <div className="vyro-card__swatches">
                       {product.colors.map((hex) => (
@@ -109,8 +97,8 @@ export default function ProductCarousel({ id, title, products = [] }) {
                       <span className="vyro-card__mrp">{formatINR(product.mrp)}</span>
                     )}
                   </div>
-                </div>
-              </article>
+                </Link>
+              </motion.article>
             );
           })}
         </div>

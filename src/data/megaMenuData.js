@@ -5,266 +5,197 @@ export const MEGA_MENU_DATA = [
     href: "/shop?collection=new",
     featured: [
       { label: "New Arrivals", href: "/shop?collection=new" },
-      { label: "VYRO NITRO™ 4", href: "/product/p1" },
-      { label: "Palermo Suede OG", href: "/product/p2" },
-      { label: "Speedcat Leather", href: "/product/p3" },
+      { label: "280 GSM Oversized Tees", href: "/shop?category=Tees" },
+      { label: "420 GSM Fleece Hoodies", href: "/shop?category=Hoodies" },
       { label: "Best Sellers", href: "/shop?collection=bestsellers" },
     ],
     columns: [
       {
-        title: "Launch Calendar",
+        title: "Latest Drops",
         links: [
-          { label: "Latest Drops", href: "/shop?collection=new" },
+          { label: "AW'26 Menswear", href: "/shop?collection=new" },
           { label: "Limited Editions", href: "/shop?collection=limited" },
-          { label: "Running Launches", href: "/shop?category=Running" },
-          { label: "Motorsport Drops", href: "/shop?category=Motorsport" },
+          { label: "Monochrome Co-ords", href: "/shop?category=Co-ords" },
         ],
       },
       {
-        title: "By Gender",
+        title: "Shop By Fit",
         links: [
-          { label: "Men's New", href: "/shop?category=Men" },
-          { label: "Women's New", href: "/shop?category=Women" },
-          { label: "Kids' New", href: "/shop?category=Kids" },
-          { label: "Unisex Sneakers", href: "/shop?category=Sneakers" },
+          { label: "Oversized", href: "/shop?category=Tees" },
+          { label: "Relaxed", href: "/shop?category=Shirts" },
+          { label: "Tapered", href: "/shop?category=Bottoms" },
         ],
       },
     ],
     promo: {
       tag: "JUST DROPPED",
-      title: "VYRO NITRO™ 4",
-      subtitle: "Maximal cushioning engineered for speed.",
+      title: "AW'26 COLLECTION",
+      subtitle: "Heavyweight fabrics crafted for modern menswear.",
+      href: "/shop?collection=new",
+      image:
+        "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=600&q=80",
+    },
+  },
+  {
+    id: "tees",
+    label: "Tees",
+    href: "/shop?category=Tees",
+    featured: [
+      { label: "All T-Shirts", href: "/shop?category=Tees" },
+      { label: "Heavyweight Boxy Tee", href: "/product/p1" },
+      { label: "Graphic Back-Prints", href: "/shop?category=Tees" },
+    ],
+    columns: [
+      {
+        title: "Styles",
+        links: [
+          { label: "Oversized Tees", href: "/shop?category=Tees" },
+          { label: "Solid Essentials", href: "/shop?category=Tees" },
+          { label: "Drop-Shoulder", href: "/shop?category=Tees" },
+        ],
+      },
+    ],
+    promo: {
+      tag: "ESSENTIAL",
+      title: "280 GSM BOXY TEE",
+      subtitle: "Thick collar, zero-shrink combed cotton.",
       href: "/product/p1",
       image:
-        "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80",
+        "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=600&q=80",
     },
   },
   {
-    id: "men",
-    label: "Men",
-    href: "/shop?category=Men",
+    id: "hoodies",
+    label: "Hoodies",
+    href: "/shop?category=Hoodies",
     featured: [
-      { label: "Shop All Men", href: "/shop?category=Men" },
-      { label: "New Arrivals", href: "/shop?collection=new" },
-      { label: "Best Sellers", href: "/shop?collection=bestsellers" },
-      { label: "Sale", href: "/shop?collection=sale" },
+      { label: "All Hoodies", href: "/shop?category=Hoodies" },
+      { label: "Essential Fleece Hoodie", href: "/product/p2" },
+      { label: "Core Zip Hoodie", href: "/product/b3" },
     ],
     columns: [
       {
-        title: "Shoes",
+        title: "Styles",
         links: [
-          { label: "Running", href: "/shop?category=Running" },
-          { label: "Sneakers", href: "/shop?category=Sneakers" },
-          { label: "Training & Gym", href: "/shop?category=Training" },
-          { label: "Motorsport", href: "/shop?category=Motorsport" },
-        ],
-      },
-      {
-        title: "Clothing",
-        links: [
-          { label: "T-Shirts & Polos", href: "/shop?category=Apparel" },
-          { label: "Hoodies & Jackets", href: "/shop?category=Apparel" },
-          { label: "Shorts & Joggers", href: "/shop?category=Apparel" },
-          { label: "Activewear", href: "/shop?category=Training" },
-        ],
-      },
-      {
-        title: "Accessories",
-        links: [
-          { label: "Bags & Backpacks", href: "/shop?category=Accessories" },
-          { label: "Caps & Headwear", href: "/shop?category=Accessories" },
-          { label: "Socks", href: "/shop?category=Accessories" },
+          { label: "Pullover Hoodies", href: "/shop?category=Hoodies" },
+          { label: "Zip Hoodies", href: "/shop?category=Hoodies" },
+          { label: "Sweatshirts", href: "/shop?category=Hoodies" },
         ],
       },
     ],
     promo: {
-      tag: "MEN'S PICK",
-      title: "UNSTOPPABLE FORM",
-      subtitle: "High-output gear built for street and gym.",
-      href: "/shop?category=Running",
-      image:
-        "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=600&q=80",
-    },
-  },
-  {
-    id: "women",
-    label: "Women",
-    href: "/shop?category=Women",
-    featured: [
-      { label: "Shop All Women", href: "/shop?category=Women" },
-      { label: "New Arrivals", href: "/shop?collection=new" },
-      { label: "Best Sellers", href: "/shop?collection=bestsellers" },
-      { label: "Sale", href: "/shop?collection=sale" },
-    ],
-    columns: [
-      {
-        title: "Shoes",
-        links: [
-          { label: "Running", href: "/shop?category=Running" },
-          { label: "Sneakers", href: "/shop?category=Sneakers" },
-          { label: "Training & Studio", href: "/shop?category=Training" },
-          { label: "Lifestyle", href: "/shop?category=Sneakers" },
-        ],
-      },
-      {
-        title: "Clothing",
-        links: [
-          { label: "Tops & Tees", href: "/shop?category=Apparel" },
-          { label: "Sports Bras", href: "/shop?category=Training" },
-          { label: "Leggings & Tights", href: "/shop?category=Apparel" },
-          { label: "Jackets & Hoodies", href: "/shop?category=Apparel" },
-        ],
-      },
-      {
-        title: "Accessories",
-        links: [
-          { label: "Gym Bags", href: "/shop?category=Accessories" },
-          { label: "Caps & Visors", href: "/shop?category=Accessories" },
-        ],
-      },
-    ],
-    promo: {
-      tag: "WOMEN'S PICK",
-      title: "MOVE WITH POWER",
-      subtitle: "Sculpted silhouettes for studio and street.",
-      href: "/shop?category=Training",
-      image:
-        "https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=600&q=80",
-    },
-  },
-  {
-    id: "sports",
-    label: "Sports",
-    href: "/shop?category=Running",
-    featured: [
-      { label: "Running", href: "/shop?category=Running" },
-      { label: "Training & Gym", href: "/shop?category=Training" },
-      { label: "Football", href: "/shop?category=Sports" },
-      { label: "Basketball", href: "/shop?category=Sneakers" },
-    ],
-    columns: [
-      {
-        title: "Running",
-        links: [
-          { label: "Road Running Shoes", href: "/shop?category=Running" },
-          { label: "Race Day Carbon", href: "/product/p4" },
-          { label: "Everyday Trainers", href: "/product/p1" },
-        ],
-      },
-      {
-        title: "Training",
-        links: [
-          { label: "HIIT & Cross Training", href: "/shop?category=Training" },
-          { label: "Gym Bags & Gear", href: "/shop?category=Accessories" },
-          { label: "Performance Apparel", href: "/shop?category=Apparel" },
-        ],
-      },
-    ],
-    promo: {
-      tag: "PERFORMANCE",
-      title: "DEVIATE ELITE 3",
-      subtitle: "Carbon-plated propulsion for race day.",
-      href: "/product/p4",
-      image:
-        "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=600&q=80",
-    },
-  },
-  {
-    id: "motorsport",
-    label: "Motorsport",
-    href: "/shop?category=Motorsport",
-    featured: [
-      { label: "Shop All Motorsport", href: "/shop?category=Motorsport" },
-      { label: "Speedcat Collection", href: "/product/p3" },
-      { label: "Track Jackets", href: "/shop?category=Apparel" },
-    ],
-    columns: [
-      {
-        title: "Collections",
-        links: [
-          { label: "VYRO Racing Division", href: "/shop?category=Motorsport" },
-          { label: "Heritage Grid Series", href: "/shop?category=Motorsport" },
-          { label: "Driver Footwear", href: "/product/p3" },
-        ],
-      },
-      {
-        title: "Apparel & Gear",
-        links: [
-          { label: "Graphic Tees", href: "/shop?category=Apparel" },
-          { label: "Caps & Bags", href: "/shop?category=Accessories" },
-        ],
-      },
-    ],
-    promo: {
-      tag: "GRID READY",
-      title: "SPEEDCAT LEATHER",
-      subtitle: "Low-profile racing icon reborn.",
-      href: "/product/p3",
-      image:
-        "https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=600&q=80",
-    },
-  },
-  {
-    id: "lifestyle",
-    label: "Lifestyle",
-    href: "/shop?category=Sneakers",
-    featured: [
-      { label: "Shop All Sneakers", href: "/shop?category=Sneakers" },
-      { label: "Palermo OG", href: "/product/p2" },
-      { label: "RS-X Efekt", href: "/product/p5" },
-    ],
-    columns: [
-      {
-        title: "Icons",
-        links: [
-          { label: "Terrace Classics", href: "/product/p2" },
-          { label: "Chunky Retro Runners", href: "/product/p5" },
-          { label: "Court Sneakers", href: "/shop?category=Sneakers" },
-        ],
-      },
-      {
-        title: "Streetwear",
-        links: [
-          { label: "Graphic Tees", href: "/shop?category=Apparel" },
-          { label: "Everyday Bags", href: "/shop?category=Accessories" },
-        ],
-      },
-    ],
-    promo: {
-      tag: "TERRACE ICON",
-      title: "PALERMO SUEDE OG",
-      subtitle: "Classic gum sole meets bold suede.",
+      tag: "420 GSM",
+      title: "FLEECE HOODIES",
+      subtitle: "Brushed interior with boxy drop shoulders.",
       href: "/product/p2",
       image:
-        "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=600&q=80",
+        "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=600&q=80",
     },
   },
   {
-    id: "kids",
-    label: "Kids",
-    href: "/shop?category=Sneakers",
+    id: "shirts",
+    label: "Shirts",
+    href: "/shop?category=Shirts",
     featured: [
-      { label: "Shop All Kids", href: "/shop?category=Sneakers" },
-      { label: "School Shoes", href: "/shop?category=Sneakers" },
-      { label: "Activewear", href: "/shop?category=Apparel" },
+      { label: "All Shirts", href: "/shop?category=Shirts" },
+      { label: "Relaxed Oxford Shirt", href: "/product/p4" },
+      { label: "Structured Overshirt", href: "/product/b2" },
     ],
     columns: [
       {
-        title: "By Category",
+        title: "Styles",
         links: [
-          { label: "Kids' Sneakers", href: "/shop?category=Sneakers" },
-          { label: "Kids' Running", href: "/shop?category=Running" },
-          { label: "Backpacks", href: "/shop?category=Accessories" },
+          { label: "Casual Shirts", href: "/shop?category=Shirts" },
+          { label: "Overshirts", href: "/shop?category=Shirts" },
+          { label: "Oxford Cotton", href: "/shop?category=Shirts" },
         ],
       },
     ],
     promo: {
-      tag: "KIDS",
-      title: "PLAY ALL DAY",
-      subtitle: "Durable comfort for non-stop movement.",
-      href: "/shop",
+      tag: "SMART CASUAL",
+      title: "OXFORD SHIRTS",
+      subtitle: "Crisp cotton tailored in a relaxed cut.",
+      href: "/product/p4",
       image:
-        "https://images.unsplash.com/photo-1511556532299-8f662fc26c06?auto=format&fit=crop&w=600&q=80",
+        "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=600&q=80",
+    },
+  },
+  {
+    id: "jackets",
+    label: "Jackets",
+    href: "/shop?category=Jackets",
+    featured: [
+      { label: "All Jackets", href: "/shop?category=Jackets" },
+      { label: "Stealth Leather Bomber", href: "/product/p3" },
+    ],
+    columns: [
+      {
+        title: "Outerwear",
+        links: [
+          { label: "Bomber Jackets", href: "/shop?category=Jackets" },
+          { label: "Leather Jackets", href: "/shop?category=Jackets" },
+        ],
+      },
+    ],
+    promo: {
+      tag: "OUTERWEAR",
+      title: "LEATHER BOMBER",
+      subtitle: "Matte finish with quilted lining.",
+      href: "/product/p3",
+      image:
+        "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=600&q=80",
+    },
+  },
+  {
+    id: "bottoms",
+    label: "Bottoms",
+    href: "/shop?category=Bottoms",
+    featured: [
+      { label: "All Bottoms", href: "/shop?category=Bottoms" },
+      { label: "Utility Cargo Denim", href: "/product/p5" },
+    ],
+    columns: [
+      {
+        title: "Styles",
+        links: [
+          { label: "Cargo Pants", href: "/shop?category=Bottoms" },
+          { label: "Straight & Tapered Denim", href: "/shop?category=Bottoms" },
+        ],
+      },
+    ],
+    promo: {
+      tag: "BOTTOMS",
+      title: "CARGO DENIM",
+      subtitle: "Articulated fit for everyday movement.",
+      href: "/product/p5",
+      image:
+        "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=600&q=80",
+    },
+  },
+  {
+    id: "coords",
+    label: "Co-ords",
+    href: "/shop?category=Co-ords",
+    featured: [
+      { label: "All Co-ords", href: "/shop?category=Co-ords" },
+      { label: "Monochrome Co-ord Set", href: "/product/b1" },
+    ],
+    columns: [
+      {
+        title: "Sets",
+        links: [
+          { label: "Two-Piece Sets", href: "/shop?category=Co-ords" },
+          { label: "Resort Sets", href: "/shop?category=Co-ords" },
+        ],
+      },
+    ],
+    promo: {
+      tag: "BESTSELLER",
+      title: "CO-ORD SETS",
+      subtitle: "Matched tailoring for instant styling.",
+      href: "/product/b1",
+      image:
+        "https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=600&q=80",
     },
   },
   {
@@ -274,27 +205,24 @@ export const MEGA_MENU_DATA = [
     highlight: true,
     featured: [
       { label: "Shop All Sale", href: "/shop?collection=sale" },
-      { label: "Up to 40% Off Shoes", href: "/shop?category=Running" },
-      { label: "Apparel Clearance", href: "/shop?category=Apparel" },
-      { label: "Accessories Deals", href: "/shop?category=Accessories" },
+      { label: "Up to 40% Off Apparel", href: "/shop?collection=sale" },
     ],
     columns: [
       {
-        title: "By Discount",
+        title: "Deals",
         links: [
-          { label: "Flat 30% Off", href: "/shop" },
-          { label: "Up to 50% Off", href: "/shop" },
-          { label: "Last Sizes Left", href: "/shop" },
+          { label: "Tees & Hoodies", href: "/shop?category=Tees" },
+          { label: "Jackets & Bottoms", href: "/shop?category=Jackets" },
         ],
       },
     ],
     promo: {
       tag: "LIMITED TIME",
-      title: "END OF SEASON SALE",
-      subtitle: "Extra 5% off on prepaid orders.",
-      href: "/shop",
+      title: "SEASON SALE",
+      subtitle: "Extra 10% off on prepaid orders.",
+      href: "/shop?collection=sale",
       image:
-        "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80",
+        "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=600&q=80",
     },
   },
 ];

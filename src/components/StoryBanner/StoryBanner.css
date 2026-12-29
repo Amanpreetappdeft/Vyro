@@ -1,40 +1,86 @@
 .vyro-story {
   position: relative;
-  min-height: 380px;
+  min-height: 620px;
   display: flex;
   align-items: center;
   justify-content: center;
   text-align: center;
   color: var(--vyro-white);
   overflow: hidden;
+  background: linear-gradient(135deg, #0b0b0b 0%, #1f1f1f 48%, #450a0a 100%);
+  transition: filter 0.35s ease;
 }
 
-.vyro-story__bg {
+.vyro-story__halftone {
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.28) 1.5px, transparent 1.5px);
+  background-size: 14px 14px;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.vyro-story__bigtext {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: clamp(6rem, 17vw, 15rem);
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  color: rgba(255, 255, 255, 0.92);
+  pointer-events: none;
+  user-select: none;
+  z-index: 2;
+}
+
+.vyro-story__star {
+  position: absolute;
+  width: 140px;
+  height: 140px;
+  z-index: 4;
+  pointer-events: none;
+  filter: drop-shadow(0 0 24px rgba(192, 132, 252, 0.75));
+  transition: transform 0.35s ease;
+}
+
+.vyro-story:hover .vyro-story__star {
+  transform: scale(1.22);
+}
+
+.vyro-story__product {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
+  opacity: 0.42;
+  mix-blend-mode: multiply;
+  z-index: 3;
+  transition: opacity 0.45s ease, filter 0.45s ease;
 }
 
-.vyro-story__scrim {
-  position: absolute;
-  inset: 0;
-  background: rgba(0, 0, 0, 0.58);
+.vyro-story:hover .vyro-story__product {
+  opacity: 0.78;
+  mix-blend-mode: normal;
 }
 
 .vyro-story__inner {
   position: relative;
-  z-index: 2;
+  z-index: 5;
   max-width: 640px;
   padding: 56px 24px;
+  background: rgba(15, 10, 28, 0.42);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
 }
 
 .vyro-story__eyebrow {
   display: inline-block;
   font-size: 11px;
   font-weight: 800;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.2em;
   color: var(--vyro-accent);
   margin-bottom: 12px;
 }
@@ -50,7 +96,7 @@
 .vyro-story__subtitle {
   font-size: 15px;
   line-height: 1.55;
-  color: rgba(255, 255, 255, 0.9);
+  color: rgba(255, 255, 255, 0.94);
   margin-bottom: 24px;
 }
 
@@ -58,17 +104,22 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  height: 44px;
-  padding-inline: 30px;
+  height: 46px;
+  padding-inline: 32px;
   background-color: var(--vyro-white);
   color: var(--vyro-black);
   font-size: 12px;
   font-weight: 800;
-  letter-spacing: 0.1em;
-  transition: background-color 0.2s ease, color 0.2s ease;
+  letter-spacing: 0.12em;
 }
 
-.vyro-story__btn:hover {
-  background-color: var(--vyro-red);
-  color: var(--vyro-white);
+@media (max-width: 768px) {
+  .vyro-story {
+    min-height: 480px;
+  }
+
+  .vyro-story__star {
+    width: 96px;
+    height: 96px;
+  }
 }

@@ -1,11 +1,46 @@
+.vyro-hero-track {
+  position: relative;
+  height: 185vh;
+  width: 100%;
+}
+
 .vyro-hero {
   position: relative;
   width: 100%;
-  min-height: 540px;
+  min-height: 760px;
   display: flex;
   align-items: center;
   overflow: hidden;
   color: var(--vyro-white);
+}
+
+.vyro-hero--fullscreen {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  min-height: 100vh;
+}
+
+.vyro-hero__scroll-hint {
+  position: absolute;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.vyro-hero__scroll-line {
+  width: 2px;
+  height: 28px;
+  background: linear-gradient(to bottom, #ffffff, transparent);
 }
 
 .vyro-hero__bg {

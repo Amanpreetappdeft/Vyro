@@ -1,0 +1,110 @@
+.vyro-editorial {
+  position: relative;
+  overflow: hidden;
+  background-color: #0b0b0b;
+  color: var(--vyro-white);
+  padding: 130px 24px;
+  border-top: 1px solid #222222;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.vyro-editorial__watermark {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: clamp(6rem, 18vw, 16rem);
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+  color: rgba(255, 255, 255, 0.035);
+  pointer-events: none;
+  user-select: none;
+}
+
+.vyro-editorial__inner {
+  position: relative;
+  z-index: 2;
+  max-width: 900px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.vyro-editorial__rule {
+  width: 120px;
+  height: 1px;
+  background-color: var(--vyro-accent);
+  transform-origin: center;
+  margin-bottom: 28px;
+}
+
+.vyro-editorial__eyebrow {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.28em;
+  color: var(--vyro-accent);
+  margin-bottom: 20px;
+}
+
+.vyro-editorial__mask {
+  overflow: hidden;
+  margin-bottom: 40px;
+}
+
+.vyro-editorial__title {
+  font-size: clamp(2.6rem, 6.5vw, 5.2rem);
+  font-weight: 900;
+  line-height: 0.98;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+
+.vyro-editorial__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+}
+
+.vyro-editorial__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 48px;
+  padding-inline: 32px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.vyro-editorial__btn--primary {
+  background-color: var(--vyro-white);
+  color: var(--vyro-black);
+}
+
+.vyro-editorial__btn--primary:hover {
+  background-color: var(--vyro-accent);
+  color: var(--vyro-white);
+}
+
+.vyro-editorial__btn--ghost {
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  color: var(--vyro-white);
+}
+
+.vyro-editorial__btn--ghost:hover {
+  border-color: var(--vyro-white);
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+@media (max-width: 768px) {
+  .vyro-editorial {
+    padding: 88px 16px;
+  }
+}

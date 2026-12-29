@@ -1,0 +1,58 @@
+.vyro-marquee {
+  background-color: var(--vyro-black);
+  color: var(--vyro-white);
+  overflow: hidden;
+  border-top: 1px solid #262626;
+  border-bottom: 1px solid #262626;
+  padding: 14px 0;
+  user-select: none;
+}
+
+.vyro-marquee__track {
+  display: flex;
+  width: max-content;
+  animation: vyroMarqueeScroll 18s linear infinite;
+}
+
+.vyro-marquee:hover .vyro-marquee__track {
+  animation-play-state: paused;
+}
+
+.vyro-marquee__item {
+  font-size: 14px;
+  font-weight: 900;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding-right: 36px;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 36px;
+}
+
+.vyro-marquee__dot {
+  color: var(--vyro-red);
+  font-style: normal;
+  font-size: 16px;
+  animation: vyroPulseGlow 1.6s ease-in-out infinite;
+}
+
+@keyframes vyroMarqueeScroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-33.333%);
+  }
+}
+
+@keyframes vyroPulseGlow {
+  0%, 100% {
+    opacity: 0.65;
+    transform: scale(0.95);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.25);
+  }
+}

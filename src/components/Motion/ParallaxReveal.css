@@ -1,0 +1,11 @@
+.vyro-parallax-reveal {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  background-color: var(--vyro-white);
+}
+
+.vyro-parallax-reveal__inner {
+  will-change: transform, clip-path, opacity;
+  width: 100%;
+}

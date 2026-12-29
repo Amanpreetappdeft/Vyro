@@ -1,0 +1,135 @@
+.vyro-stack {
+  position: relative;
+  width: 100%;
+  background: linear-gradient(180deg, #111111 0%, #181818 52%, #0b0b0b 100%);
+}
+
+.vyro-stack__sticky {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  padding-top: 84px;
+  padding-bottom: 24px;
+}
+
+.vyro-stack__bigtext {
+  position: relative;
+  font-size: clamp(2.4rem, 6vw, 4.5rem);
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  line-height: 1;
+  text-align: center;
+  color: var(--vyro-white);
+  pointer-events: none;
+  user-select: none;
+  z-index: 20;
+  flex-shrink: 0;
+}
+
+.vyro-stack__deck {
+  position: relative;
+  width: min(390px, 86vw);
+  height: min(490px, 66vh);
+  z-index: 5;
+}
+
+.vyro-stack-card {
+  position: absolute;
+  inset: 0;
+  border-radius: 14px;
+  overflow: hidden;
+  background-color: var(--vyro-white);
+  box-shadow: 0 28px 60px rgba(0, 0, 0, 0.28);
+  will-change: transform;
+}
+
+.vyro-stack-card__link {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.vyro-stack-card__media {
+  position: relative;
+  flex: 1;
+  background-color: var(--vyro-light);
+  overflow: hidden;
+}
+
+.vyro-stack-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s ease;
+}
+
+.vyro-stack-card:hover .vyro-stack-card__media img {
+  transform: scale(1.06);
+}
+
+.vyro-stack-card__badge {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  z-index: 2;
+  padding: 5px 10px;
+  background-color: var(--vyro-black);
+  color: var(--vyro-white);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+}
+
+.vyro-stack-card__badge.is-sale {
+  background-color: var(--vyro-red);
+}
+
+.vyro-stack-card__body {
+  padding: 20px 22px 24px;
+  background-color: var(--vyro-white);
+  color: var(--vyro-black);
+}
+
+.vyro-stack-card__num {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  color: var(--vyro-red);
+  margin-bottom: 6px;
+}
+
+.vyro-stack-card__name {
+  font-size: 20px;
+  font-weight: 900;
+  margin-bottom: 4px;
+}
+
+.vyro-stack-card__cat {
+  font-size: 13px;
+  color: var(--vyro-muted);
+  margin-bottom: 10px;
+}
+
+.vyro-stack-card__prices {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.vyro-stack-card__price {
+  font-size: 18px;
+  font-weight: 900;
+}
+
+.vyro-stack-card__mrp {
+  font-size: 13px;
+  color: var(--vyro-muted);
+  text-decoration: line-through;
+}
