@@ -1,0 +1,84 @@
+.vyro-account {
+  background-color: var(--vyro-light);
+  padding: 64px 16px 88px;
+  display: flex;
+  justify-content: center;
+}
+
+.vyro-account__card {
+  width: 100%;
+  max-width: 440px;
+  background-color: var(--vyro-white);
+  padding: 36px 32px;
+  border: 1px solid var(--vyro-border);
+}
+
+.vyro-account__title {
+  font-size: 22px;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.vyro-account__tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-bottom: 1px solid var(--vyro-border);
+  margin-bottom: 24px;
+}
+
+.vyro-account__tabs button {
+  padding-block: 12px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: var(--vyro-muted);
+  border-bottom: 2px solid transparent;
+}
+
+.vyro-account__tabs button.is-active {
+  color: var(--vyro-black);
+  border-bottom-color: var(--vyro-black);
+}
+
+.vyro-account__form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.vyro-account__field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.vyro-account__field span {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.vyro-account__field input {
+  height: 44px;
+  padding-inline: 12px;
+  border: 1px solid #d4d4d4;
+  font-size: 14px;
+}
+
+.vyro-account__submit {
+  height: 46px;
+  margin-top: 8px;
+  background-color: var(--vyro-black);
+  color: var(--vyro-white);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  transition: background-color 0.2s ease;
+}
+
+.vyro-account__submit:hover {
+  background-color: var(--vyro-accent);
+}

@@ -1,0 +1,90 @@
+.vyro-about {
+  background-color: var(--vyro-white);
+  padding-bottom: 72px;
+}
+
+.vyro-about__hero {
+  background-color: var(--vyro-charcoal);
+  color: var(--vyro-white);
+  padding: 72px 0;
+}
+
+.vyro-about__eyebrow {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  color: var(--vyro-accent);
+  margin-bottom: 12px;
+}
+
+.vyro-about__title {
+  font-size: clamp(2.2rem, 5vw, 3.6rem);
+  font-weight: 900;
+  line-height: 1.02;
+  max-width: 720px;
+  margin-bottom: 16px;
+}
+
+.vyro-about__lead {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #cfcfcf;
+  max-width: 580px;
+}
+
+.vyro-about__stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  padding: 56px 24px;
+}
+
+.vyro-about__stat {
+  border-left: 3px solid var(--vyro-black);
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.vyro-about__stat strong {
+  font-size: 32px;
+  font-weight: 900;
+}
+
+.vyro-about__stat span {
+  font-size: 14px;
+  color: var(--vyro-muted);
+}
+
+.vyro-about__cta-box {
+  background-color: var(--vyro-light);
+  padding: 48px 32px;
+  text-align: center;
+}
+
+.vyro-about__cta-box h2 {
+  font-size: 24px;
+  font-weight: 900;
+  margin-bottom: 18px;
+}
+
+.vyro-about__cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 46px;
+  padding-inline: 30px;
+  background-color: var(--vyro-black);
+  color: var(--vyro-white);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+}
+
+@media (max-width: 768px) {
+  .vyro-about__stats {
+    grid-template-columns: 1fr;
+  }
+}

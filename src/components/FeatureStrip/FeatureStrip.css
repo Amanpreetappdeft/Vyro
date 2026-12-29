@@ -1,0 +1,40 @@
+.vyro-features {
+  background-color: var(--vyro-light);
+  border-top: 1px solid var(--vyro-border);
+  padding: 36px 0;
+}
+
+.vyro-features__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.vyro-features__item {
+  border-left: 3px solid var(--vyro-black);
+  padding-left: 16px;
+}
+
+.vyro-features__title {
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  margin-bottom: 4px;
+}
+
+.vyro-features__desc {
+  font-size: 13px;
+  color: var(--vyro-muted);
+}
+
+@media (max-width: 900px) {
+  .vyro-features__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .vyro-features__grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,203 @@
+.vyro-shop {
+  background-color: var(--vyro-white);
+  padding-bottom: 72px;
+}
+
+.vyro-shop__banner {
+  background-color: var(--vyro-charcoal);
+  color: var(--vyro-white);
+  padding: 52px 0;
+}
+
+.vyro-shop__eyebrow {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  color: var(--vyro-accent);
+  margin-bottom: 10px;
+}
+
+.vyro-shop__title {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  margin-bottom: 8px;
+}
+
+.vyro-shop__subtitle {
+  font-size: 15px;
+  color: #cfcfcf;
+  max-width: 540px;
+}
+
+.vyro-shop__body {
+  padding-top: 32px;
+}
+
+.vyro-shop__toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--vyro-border);
+  margin-bottom: 28px;
+}
+
+.vyro-shop__filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.vyro-shop__pill {
+  padding: 8px 16px;
+  border: 1px solid #d4d4d4;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  background-color: var(--vyro-white);
+  color: var(--vyro-black);
+  transition: all 0.2s ease;
+}
+
+.vyro-shop__pill:hover {
+  border-color: var(--vyro-black);
+}
+
+.vyro-shop__pill.is-active {
+  background-color: var(--vyro-black);
+  border-color: var(--vyro-black);
+  color: var(--vyro-white);
+}
+
+.vyro-shop__meta {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.vyro-shop__count {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--vyro-muted);
+}
+
+.vyro-shop__sort {
+  height: 38px;
+  padding-inline: 12px;
+  border: 1px solid #d4d4d4;
+  background-color: var(--vyro-white);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.vyro-shop__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px 18px;
+}
+
+.vyro-shop-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.vyro-shop-card__media {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  background-color: var(--vyro-light);
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+
+.vyro-shop-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.vyro-shop-card:hover .vyro-shop-card__img {
+  transform: scale(1.05);
+}
+
+.vyro-shop-card__badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 2;
+  padding: 4px 8px;
+  background-color: var(--vyro-black);
+  color: var(--vyro-white);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.vyro-shop-card__badge.is-sale {
+  background-color: var(--vyro-red);
+}
+
+.vyro-shop-card__info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.vyro-shop-card__swatches {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 4px;
+}
+
+.vyro-shop-card__swatch {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 1px solid #d4d4d4;
+}
+
+.vyro-shop-card__name {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.vyro-shop-card__cat {
+  font-size: 12px;
+  color: var(--vyro-muted);
+}
+
+.vyro-shop-card__prices {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 2px;
+}
+
+.vyro-shop-card__price {
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.vyro-shop-card__mrp {
+  font-size: 12px;
+  color: var(--vyro-muted);
+  text-decoration: line-through;
+}
+
+@media (max-width: 1024px) {
+  .vyro-shop__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .vyro-shop__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px 12px;
+  }
+}

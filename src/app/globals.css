@@ -1,26 +1,66 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --vyro-black: #000000;
+  --vyro-charcoal: #181818;
+  --vyro-surface: #111111;
+  --vyro-light: #f4f4f4;
+  --vyro-border: #e5e5e5;
+  --vyro-muted: #6e6e6e;
+  --vyro-white: #ffffff;
+  --vyro-red: #c8102e;
+  --vyro-accent: #ae946d;
+  --vyro-font-sans: var(--font-geist-sans), "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --vyro-container: 1440px;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+html,
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--vyro-white);
+  color: var(--vyro-black);
+  font-family: var(--vyro-font-sans);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.vyro-container {
+  width: 100%;
+  max-width: var(--vyro-container);
+  margin: 0 auto;
+  padding-inline: 24px;
+}
+
+.vyro-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+@media (max-width: 768px) {
+  .vyro-container {
+    padding-inline: 16px;
+  }
 }

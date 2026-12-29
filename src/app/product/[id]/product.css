@@ -1,0 +1,209 @@
+.vyro-pdp {
+  background-color: var(--vyro-white);
+  padding-top: 24px;
+}
+
+.vyro-pdp__crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--vyro-muted);
+  margin-bottom: 28px;
+}
+
+.vyro-pdp__crumbs a:hover {
+  color: var(--vyro-black);
+  text-decoration: underline;
+}
+
+.vyro-pdp__grid {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 48px;
+  padding-bottom: 48px;
+  border-bottom: 1px solid var(--vyro-border);
+}
+
+.vyro-pdp__main-img-wrap {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  background-color: var(--vyro-light);
+  overflow: hidden;
+}
+
+.vyro-pdp__main-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.vyro-pdp__badge {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  z-index: 2;
+  padding: 6px 12px;
+  background-color: var(--vyro-black);
+  color: var(--vyro-white);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.vyro-pdp__category {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--vyro-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 6px;
+}
+
+.vyro-pdp__title {
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  font-weight: 900;
+  line-height: 1.08;
+  margin-bottom: 10px;
+}
+
+.vyro-pdp__rating {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.vyro-pdp__reviews {
+  color: var(--vyro-muted);
+  font-weight: 500;
+}
+
+.vyro-pdp__prices {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.vyro-pdp__price {
+  font-size: 24px;
+  font-weight: 900;
+}
+
+.vyro-pdp__mrp {
+  font-size: 16px;
+  color: var(--vyro-muted);
+  text-decoration: line-through;
+}
+
+.vyro-pdp__tax {
+  font-size: 12px;
+  color: var(--vyro-muted);
+}
+
+.vyro-pdp__desc {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #333333;
+  margin-bottom: 24px;
+}
+
+.vyro-pdp__group {
+  margin-bottom: 22px;
+}
+
+.vyro-pdp__label {
+  display: block;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.vyro-pdp__colors {
+  display: flex;
+  gap: 10px;
+}
+
+.vyro-pdp__color {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 2px solid #d4d4d4;
+}
+
+.vyro-pdp__color.is-active {
+  outline: 2px solid var(--vyro-black);
+  outline-offset: 2px;
+}
+
+.vyro-pdp__sizes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.vyro-pdp__size {
+  min-width: 68px;
+  height: 42px;
+  padding-inline: 12px;
+  border: 1px solid #d4d4d4;
+  font-size: 13px;
+  font-weight: 700;
+  transition: all 0.15s ease;
+}
+
+.vyro-pdp__size:hover {
+  border-color: var(--vyro-black);
+}
+
+.vyro-pdp__size.is-active {
+  background-color: var(--vyro-black);
+  border-color: var(--vyro-black);
+  color: var(--vyro-white);
+}
+
+.vyro-pdp__actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.vyro-pdp__add {
+  flex: 1;
+  height: 50px;
+  background-color: var(--vyro-black);
+  color: var(--vyro-white);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  transition: background-color 0.2s ease;
+}
+
+.vyro-pdp__add:hover {
+  background-color: var(--vyro-accent);
+}
+
+.vyro-pdp__wish {
+  height: 50px;
+  padding-inline: 22px;
+  border: 1.5px solid var(--vyro-black);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+}
+
+@media (max-width: 900px) {
+  .vyro-pdp__grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}
